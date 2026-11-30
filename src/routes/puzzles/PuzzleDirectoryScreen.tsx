@@ -140,7 +140,10 @@ export function PuzzleDirectoryScreen() {
     .filter(
       (p) => difficultyFilter === "all" || p.difficulty === difficultyFilter,
     )
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+    .sort(
+      (a, b) =>
+        new Date(b.publishedAt).getTime() - new Date(a.publishedAt).getTime(),
+    );
 
   return (
     <div className={styles.container}>

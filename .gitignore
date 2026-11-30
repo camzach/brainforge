@@ -14,3 +14,6 @@ public/card-images/
 
 # Puzzles not yet published (kept locally, not in the repo)
 src/routes/puzzles/unreleased/
+
+# Generated from the remote puzzle scenario schema at build/dev time
+src/routes/puzzles/scenario.generated.d.ts
