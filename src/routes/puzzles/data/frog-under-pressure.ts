@@ -22,11 +22,15 @@ const puzzle: KeyforgePuzzle = {
   },
   spec: {
     title: "Frog Under Pressure",
+    author: "Chix Brocrrp",
     description: "Forge a key this turn.",
     player1: {
       houses: ["sanctum", "untamed", "brobnar"],
       amber: 4,
-      keys: { red: true, blue: true },
+      keys: {
+        red: true,
+        blue: true,
+      },
       inPlay: [
         {
           card: "keyfrog",
@@ -49,11 +53,19 @@ const puzzle: KeyforgePuzzle = {
     player2: {
       houses: ["unfathomable", "dis", "sanctum"],
       amber: 6,
-      keys: { red: true, yellow: true },
+      keys: {
+        red: true,
+        yellow: true,
+      },
       inPlay: [
-        { card: "charette", tokens: { amber: 3 } },
+        {
+          card: "charette",
+          tokens: {
+            amber: 3,
+          },
+        },
         "gub",
-        { card: "the-vaultkeeper", tokens: { armor: 1 } },
+        "the-vaultkeeper",
       ],
     },
   },
